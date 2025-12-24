@@ -78,7 +78,3 @@ The application generates a structured JSON output with the following format:
 - Works best with well-structured documentation websites
 - May not handle JavaScript-rendered content without additional configuration
 - Rate limiting or anti-scraping measures on some sites may affect results
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
